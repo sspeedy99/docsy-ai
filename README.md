@@ -1,6 +1,6 @@
 # 🧠 Docsy
 
-**Self-hosted AI Q&A platform for developers and teams.**  
+**Self-hosted AI Knowledge platform for developers and teams.**  
 Ask questions over your technical docs, design PDFs, and internal content — all processed locally with LLMs.
 
 ---
